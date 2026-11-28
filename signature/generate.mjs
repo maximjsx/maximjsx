@@ -87,11 +87,11 @@ async function fetchStats() {
     github(`/search/issues?q=author:${USERNAME}+type:pr&per_page=1`),
   ]);
   return [
-    { label: "STARS", value: repos.reduce((sum, repo) => sum + repo.stargazers_count, 0) },
-    { label: "COMMITS", value: commits.total_count },
-    { label: "PULL REQUESTS", value: prs.total_count },
-    { label: "FOLLOWERS", value: user.followers },
-    { label: "REPOS", value: repos.length },
+    { label: "stars", value: repos.reduce((sum, repo) => sum + repo.stargazers_count, 0) },
+    { label: "commits", value: commits.total_count },
+    { label: "pull requests", value: prs.total_count },
+    { label: "followers", value: user.followers },
+    { label: "repos", value: repos.length },
   ];
 }
 
@@ -170,6 +170,21 @@ function parallax(rand) {
     .join("\n      ");
 }
 
+// two spiral arms of loose dots, squashed by the parent so it reads as a tilted disc
+function galaxy(rand) {
+  const dots = [];
+  for (let arm = 0; arm < 2; arm++) {
+    for (let i = 0; i < 70; i++) {
+      const t = i / 70;
+      const angle = arm * Math.PI + t * 3.4 + (rand() - 0.5) * 0.5;
+      const dist = 4 + t * 40 + (rand() - 0.5) * 5;
+      const opacity = r(mix(0.5, 0.12, t) * mix(0.6, 1, rand()));
+      dots.push(`<circle cx="${r(Math.cos(angle) * dist)}" cy="${r(Math.sin(angle) * dist)}" r="${r(mix(0.35, 0.8, rand()))}" fill="#e8dcff" opacity="${opacity}"/>`);
+    }
+  }
+  return dots.join("");
+}
+
 function shootingStars() {
   return [
     { x: 620, y: 30, delay: 6, every: 11 },
@@ -183,17 +198,10 @@ function shootingStars() {
 }
 
 function statsRow(stats, revealAt) {
-  const slot = (W - 160) / stats.length;
-  return stats
-    .map((stat, i) => {
-      const x = r(80 + slot * (i + 0.5));
-      const delay = at(revealAt + i * 140);
-      return `<g class="reveal" style="animation-delay: ${delay}">
-      <text class="stat" x="${x}" y="${STATS_Y}" text-anchor="middle">${compact(stat.value)}</text>
-      <text class="label" x="${x}" y="${STATS_Y + 18}" text-anchor="middle">${stat.label}</text>
-    </g>`;
-    })
-    .join("\n    ");
+  const parts = stats
+    .map((stat, i) => `<tspan class="stat"${i ? ' dx="26"' : ""}>${compact(stat.value)}</tspan><tspan class="label"> ${stat.label}</tspan>`)
+    .join("");
+  return `<text class="reveal stats" x="${W / 2}" y="${STATS_Y}" text-anchor="middle" style="animation-delay: ${at(revealAt)}">${parts}</text>`;
 }
 
 function render(letters, stats) {
@@ -319,8 +327,9 @@ function render(letters, stats) {
       to { opacity: 1; filter: blur(0); transform: none; }
     }
     .line { font: 300 19px "Geist", "Segoe UI", system-ui, sans-serif; letter-spacing: .02em; }
-    .stat { font: 300 22px "Geist", "Segoe UI", system-ui, sans-serif; fill: #f4f1ea; }
-    .label { font: 9.5px "Geist Mono", ui-monospace, Consolas, monospace; letter-spacing: .18em; fill: #6a655d; }
+    .stats { font: 300 15px "Geist", "Segoe UI", system-ui, sans-serif; }
+    .stat { fill: #ebe6dc; }
+    .label { fill: #77726a; }
 
     @keyframes fade { to { opacity: 1; } }
 
@@ -339,7 +348,6 @@ function render(letters, stats) {
       <feGaussianBlur stdDeviation="1.2" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <filter id="haze" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
     <filter id="soft-edge" filterUnits="userSpaceOnUse" x="-20" y="-20" width="${SIG_W + 40}" height="${SIG_H + 40}">
       <feGaussianBlur stdDeviation="1.6"/>
     </filter>
@@ -424,10 +432,9 @@ function render(letters, stats) {
       </g>
       <g class="galaxy">
         <g transform="translate(0 70) rotate(-24)">
-          <g class="spin">
-            <ellipse rx="46" ry="13" fill="url(#galaxy-core)" filter="url(#haze)"/>
-            <ellipse rx="30" ry="7" fill="url(#galaxy-core)" transform="rotate(38)" filter="url(#haze)"/>
-            <ellipse rx="9" ry="3.4" fill="#fff4de" opacity=".35"/>
+          <g transform="scale(1 .36)">
+            <circle r="44" fill="url(#galaxy-core)" opacity=".5"/>
+            <g class="spin">${galaxy(random(11))}</g>
           </g>
         </g>
       </g>

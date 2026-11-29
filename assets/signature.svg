@@ -279,7 +279,7 @@
     <rect class="lamp" x="210" y="204" width="420" height="1" fill="url(#lamp-light)"/>
 
     <text class="reveal line" x="420" y="190" text-anchor="middle" fill="url(#line-ink)" style="animation-delay: 5.1s">Made by Maxim.jsx, click me to add this card to your readme as well 😎</text>
-    <text class="reveal stats" x="420" y="252" text-anchor="middle" style="animation-delay: 5.4s"><tspan class="stat">230</tspan><tspan class="label"> stars</tspan><tspan class="stat" dx="26">7.9k</tspan><tspan class="label"> commits</tspan><tspan class="stat" dx="26">220</tspan><tspan class="label"> pull requests</tspan><tspan class="stat" dx="26">82</tspan><tspan class="label"> followers</tspan><tspan class="stat" dx="26">160</tspan><tspan class="label"> repos</tspan></text>
+    <text class="reveal stats" x="420" y="252" text-anchor="middle" style="animation-delay: 5.4s"><tspan class="stat">230</tspan><tspan class="label"> stars</tspan><tspan class="stat" dx="26">7.9k</tspan><tspan class="label"> commits</tspan><tspan class="stat" dx="26">221</tspan><tspan class="label"> pull requests</tspan><tspan class="stat" dx="26">82</tspan><tspan class="label"> followers</tspan><tspan class="stat" dx="26">161</tspan><tspan class="label"> repos</tspan></text>
 
     <rect class="grain" x="-420" y="-150" width="1680" height="600" filter="url(#noise)" opacity=".035"/>
   </g>

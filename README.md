@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/maximjsx/fancy-readme-stats" target="_blank">
-    <img src="https://raw.githubusercontent.com/maximjsx/maximjsx/main/assets/signature.svg?v=b4ceb148" alt="Maxim">
+    <img src="https://raw.githubusercontent.com/maximjsx/maximjsx/main/assets/signature.svg?v=7f9379b2" alt="Maxim">
   </a>
 </div>
 

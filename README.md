@@ -4,6 +4,10 @@
   </a>
 </div>
 
+<div align="center">
+  <img src="https://live-gif-test.vercel.app/api/clock" alt="Time in Bulgaria">
+</div>
+
 ---
 
 ```stl

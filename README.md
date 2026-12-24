@@ -6671,9 +6671,9 @@ and submit the application.
 <!--START_SECTION:users-->
 | Name | Picture | Date |
 | ---- | ---------------- | ---- |
+| [salif](https://github.com/salif) | <img src="https://avatars.githubusercontent.com/salif" width="30" height="30" /> | 2026-12-24 |
 | [bezos](https://github.com/bezos) | <img src="https://avatars.githubusercontent.com/bezos" width="30" height="30" /> | 2026-12-14 |
 | ⭐ [tjorgef](https://github.com/tjorgef) | <img src="https://avatars.githubusercontent.com/tjorgef" width="30" height="30" /> | 2026-11-22 |
-| ⭐ [maximjsx](https://github.com/maximjsx) | <img src="https://avatars.githubusercontent.com/maximjsx" width="30" height="30" /> | 2026-05-19 |
 
 <!--END_SECTION:users-->
 
@@ -6683,6 +6683,7 @@ and submit the application.
 <!--START_SECTION:old_users-->
 | Name | Picture | Date |
 | ---- | ---------------- | ---- |
+| ⭐ [maximjsx](https://github.com/maximjsx) | <img src="https://avatars.githubusercontent.com/maximjsx" width="30" height="30" /> | 2026-05-19 |
 | [unemployedfemboy](https://github.com/unemployedfemboy) | <img src="https://avatars.githubusercontent.com/unemployedfemboy" width="30" height="30" /> | 2026-04-27 |
 | [bdfjohannes](https://github.com/bdfjohannes) | <img src="https://avatars.githubusercontent.com/bdfjohannes" width="30" height="30" /> | 2026-03-10 |
 | [feeeedox](https://github.com/feeeedox) | <img src="https://avatars.githubusercontent.com/feeeedox" width="30" height="30" /> | 2026-02-20 |

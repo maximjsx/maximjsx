@@ -6671,7 +6671,7 @@ and submit the application.
 <!--START_SECTION:users-->
 | Name | Picture | Date |
 | ---- | ---------------- | ---- |
-| [salif](https://github.com/salif) | <img src="https://avatars.githubusercontent.com/salif" width="30" height="30" /> | 2026-12-24 |
+| ⭐ [salif](https://github.com/salif) | <img src="https://avatars.githubusercontent.com/salif" width="30" height="30" /> | 2026-12-24 |
 | [bezos](https://github.com/bezos) | <img src="https://avatars.githubusercontent.com/bezos" width="30" height="30" /> | 2026-12-14 |
 | ⭐ [tjorgef](https://github.com/tjorgef) | <img src="https://avatars.githubusercontent.com/tjorgef" width="30" height="30" /> | 2026-11-22 |
 
